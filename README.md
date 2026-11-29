@@ -2,7 +2,7 @@
 
 Lead Software Engineer at Hyre, based in Lahore, Pakistan.
 
-I build SaaS platforms and AI products end to end, from the first database design to the production launch. Six years across full stack web, mobile and cloud, mostly with early stage teams.
+I build SaaS platforms and AI products end to end, from the first database design to the production launch. More than five years across full stack web, mobile and cloud, mostly with early stage teams.
 
 ### Currently
 
@@ -11,9 +11,9 @@ Leading engineering on [Connekt](https://letsconnekt.com), a recruitment CRM tha
 ### Selected work
 
 - [Connekt](https://letsconnekt.com): recruitment CRM for agencies and hiring teams.
-- [O1](https://o1-project.vercel.app): one dashboard to launch and manage apps on AWS, Azure, Google Cloud and DigitalOcean.
-- [Event Rush](https://eventrush.com): event platform where organisers sell tickets online.
-- [Golden Leaf Automotive](https://www.goldenleafautomotive.com): website for an automotive business, with online payments.
+- [O1](https://www.01labs.net): one control panel to run servers, cloud accounts, blockchain nodes and smart devices with plain language commands.
+- [Event Rush](https://eventrush.vip): ticketing site where organisers sell tickets and get paid.
+- [Golden Leaf Automotive](https://goldenleafautomotive.com): online store for classic car parts, for customers and dealers.
 
 ### Stack
 
